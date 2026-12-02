@@ -36,16 +36,9 @@
 ---
 
 ### ⚙️ Core Tech Stack & Expertise
-![C#](https:// + img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https:// + img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Microsoft SQL Server](https:// + img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![HTML5](https:// + img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https:// + img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https:// + img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Android](https:// + img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Wear OS](https:// + img.shields.io/badge/Wear%20OS-4285F4?style=for-the-badge&logo=wearos&logoColor=white)
-![Cybersecurity](https:// + img.shields.io/badge/Web%20Security-000000?style=for-the-badge&logo=shield&logoColor=white)
-![Technical SEO](https:// + img.shields.io/badge/Technical%20SEO-47A248?style=for-the-badge&logo=google&logoColor=white)
+![Tech Stack](https:// + skillicons.dev/icons?i=cs,dotnet,html,css,js,androidstudio)
+
+`C#` • `.NET` • `MS SQL Server` • `Database Architecture` • `HTML5` • `CSS3` • `JavaScript` • `Android / Wear OS` • `Web Security` • `Technical SEO`
 
 ---
 
