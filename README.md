@@ -5,6 +5,12 @@
 
 ---
 
+### 🏢 Entrepreneurship & Telecom Solution Partnerships (2011 – 2023)
+* **Founder & Business Owner:** Established and managed my own technology and telecommunications company for over a decade.
+* **Enterprise Telecom Partnerships:** Operated as an official solution partner for Türkiye's leading telecommunications providers, including **Turkcell**, **Vodafone**, **TurkNet**, and **Millenicom**, managing customer acquisition, infrastructure coordination, and end-to-end operational solutions.
+
+---
+
 ### 🎓 Education & Certifications
 * **2013 | Microsoft Software & Database Expertise (German & English)**  
   *Bahçeşehir University & [GFN GmbH](https://gfn.de) (Germany) Partnership — Admitted via merit-based IQ & aptitude selection exam*
