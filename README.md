@@ -1,16 +1,41 @@
-## Hi there 👋
+### Hi there, I'm Volkan Pekduru 👋
 
-<!--
-**volkanpekduru/volkanpekduru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Computer Programmer** | **Microsoft Software & Database Specialist**  
+🚀 Developing Web Platforms, Mobile & Smartwatch Apps, Watch Faces, **LRF Guide**, and Digital Solutions for Local Businesses.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Education & Certifications
+* **2013 | Microsoft Software & Database Expertise (German & English)**  
+  *Bahçeşehir University & [GFN GmbH](https://gfn.de) (Germany) Partnership — Admitted via merit-based IQ & aptitude selection exam*
+* **2011 | Associate Degree in Computer Programming**  
+  *Beykent University*
+* **2002 | Certified Computer Operator** *(Bilgisayar İşletmenliği Sertifikası)*
+
+---
+
+### 🛡️ Early Web, Cybersecurity & Gaming Heritage (2000 – 2005)
+* **Cybersecurity & Early Turkish Web Pioneer:** One of the most active founding contributors and pioneers in early Turkish internet security communities and foundational web ecosystems.
+* **Community & Forum Administration:** Served as a core Administrator for **sanalforum.com** and **sanaldarbe.com**, managing large-scale early Turkish digital communities.
+* **Mobile Web (WAP) Development:** Actively engineered and contributed to the development of early **WAP-based mobile websites** in Türkiye.
+* **Game Server Architecture:** Built, configured, and administered multiple **online game servers**, gaining deep hands-on experience in networking, server security, and system administration.
+
+---
+
+### 🛠️ Featured Projects & Digital Solutions
+* 🎣 **[LRF Rehberi](https://www.lrfrehberi.com)** – Comprehensive Light Rock Fishing guide, knot & technique tutorials, and upcoming Android & Wear OS companion apps.
+* 🔧 **[Pulsar Tesisat](https://pulsartesisat.com)** – End-to-end web design, technical SEO, and local business digital presence management.
+* ⌚ **Smartwatch Apps & Watch Faces** – Custom utility applications and watch faces currently in development.
+
+---
+
+### ⚙️ Core Tech Stack & Expertise
+`C#` • `.NET` • `MS SQL Server` • `Database Architecture` • `HTML5` • `CSS3` • `JavaScript` • `Android / Wear OS` • `Web Security` • `Technical SEO`
+
+---
+
+### 🌐 Connect & Follow
+* 🎣 **LRF Rehberi Web:** [lrfrehberi.com](https://www.lrfrehberi.com)
+* 📺 **YouTube:** [@lrf.rehberi](https://youtube.com)
+* 📸 **Instagram:** [@lrfrehberi](https://instagram.com)
+* 📘 **Facebook:** [lrfrehberi](https://facebook.com)
