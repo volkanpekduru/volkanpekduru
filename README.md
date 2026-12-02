@@ -29,19 +29,28 @@
 ---
 
 ### 🛠️ Featured Projects & Digital Solutions
-* 🎣 **[LRF Rehberi](https://www.lrfrehberi.com)** – Comprehensive Light Rock Fishing guide, knot & technique tutorials, and upcoming Android & Wear OS companion apps.
+* 🎣 **[LRF Rehberi](https://lrfrehberi.com)** – Comprehensive Light Rock Fishing guide, knot & technique tutorials, and upcoming Android & Wear OS companion apps.
 * 🔧 **[Pulsar Tesisat](https://pulsartesisat.com)** – End-to-end web design, technical SEO, and local business digital presence management.
 * ⌚ **Smartwatch Apps & Watch Faces** – Custom utility applications and watch faces currently in development.
 
 ---
 
 ### ⚙️ Core Tech Stack & Expertise
-`C#` • `.NET` • `MS SQL Server` • `Database Architecture` • `HTML5` • `CSS3` • `JavaScript` • `Android / Wear OS` • `Web Security` • `Technical SEO`
+![C#](https://shields.io)
+![.NET](https://shields.io)
+![Microsoft SQL Server](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![Android](https://shields.io)
+![Wear OS](https://shields.io)
+![Cybersecurity](https://shields.io)
+![Technical SEO](https://shields.io)
 
 ---
 
 ### 🌐 Connect & Follow
-* 🎣 **LRF Rehberi Web:** [lrfrehberi.com](https://www.lrfrehberi.com)
-* 📺 **YouTube:** [@lrf.rehberi](https://youtube.com)
-* 📸 **Instagram:** [@lrfrehberi](https://instagram.com)
-* 📘 **Facebook:** [lrfrehberi](https://facebook.com)
+[![LRF Rehberi Web](https://shields.io)](https://lrfrehberi.com)
+[![YouTube](https://shields.io)](https://youtube.com)
+[![Instagram](https://shields.io)](https://instagram.com)
+[![Facebook](https://shields.io)](https://facebook.com)
