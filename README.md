@@ -36,9 +36,9 @@
 ---
 
 ### ⚙️ Core Tech Stack & Expertise
-![Tech Stack](https://skillicons.dev/icons?i=cs,dotnet,html,css,js,androidstudio)
+![Tech Stack](https://skillicons.dev/icons?i=cs,dotnet,html,css,js,androidstudio,visualstudio,vscode)
 
-`C#` • `.NET` • `MS SQL Server` • `Database Architecture` • `HTML5` • `CSS3` • `JavaScript` • `Android / Wear OS` • `Web Security` • `Technical SEO`
+`C#` • `.NET` • `MS SQL Server` • `Database Architecture` • `HTML5` • `CSS3` • `JavaScript` • `Android / Wear OS` • `Visual Studio` • `VS Code` • `Web Security` • `Technical SEO`
 
 ---
 
